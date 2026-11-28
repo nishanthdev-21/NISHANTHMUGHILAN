@@ -2,7 +2,7 @@
 
 # Nishanth Mughilan
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=22D3A5&center=true&vCenter=true&width=520&lines=Software+development+%2B+data+science;Java+%C2%B7+Python+%C2%B7+Spring+Boot;Building+things+that+blend+logic+and+creativity" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=22D3A5&center=true&vCenter=true&width=600&lines=Software+development+%2B+data+science;Java+%C2%B7+Python+%C2%B7+Spring+Boot;Building+things+that+blend+logic+and+creativity" alt="Typing intro" />
 
 <br/>
 
